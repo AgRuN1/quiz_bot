@@ -1,0 +1,6 @@
+.idea
+.env
+logs
+pgdata
+__pycache__
+.venv
